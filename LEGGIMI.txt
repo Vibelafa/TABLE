@@ -1,0 +1,30 @@
+TABLE - come metterla sul telefono (Android)
+
+1. Pubblicala su GitHub Pages (una volta sola, dal computer)
+   - Vai su github.com, accedi e premi "New repository".
+   - Nome: table. Visibilità: Public. Premi "Create repository".
+   - Nella pagina del repository premi "uploading an existing file".
+   - Trascina TUTTO il contenuto di questa cartella (index.html, sw.js,
+     manifest.webmanifest, LEGGIMI.txt e le cartelle icons, fonts, img).
+     Non trascinare la cartella stessa: il file index.html deve stare in cima.
+   - Premi "Commit changes".
+   - Vai in Settings > Pages. In "Build and deployment" scegli
+     Source: "Deploy from a branch", Branch: "main" e cartella "/ (root)". Save.
+   - Dopo 1-2 minuti l'indirizzo sarà: https://TUO-NOME-UTENTE.github.io/table/
+
+2. Installala sul telefono
+   - Apri quell'indirizzo con Chrome sul telefono.
+   - Menu (tre puntini) > "Installa app" (o "Aggiungi a schermata Home").
+   - Trovi l'icona Table tra le app: si apre a schermo intero e funziona
+     anche senza internet (il microfono invece ha bisogno della connessione).
+
+3. I tuoi dati
+   - Dispensa, piano, voti, note e foto restano solo sul telefono.
+   - Ogni tanto: Calendario > Simulatore > Dati > "Scarica backup".
+     Se cambi telefono o cancelli i dati di Chrome, usa "Carica backup".
+   - Disinstallare l'app o cancellare i dati del sito cancella anche i dati di Table.
+
+4. Aggiornamenti
+   - Quando ricevi una nuova versione, ricarica i file nel repository
+     (stessa procedura, sovrascrivendo). Il telefono la prende alla
+     prossima apertura con internet; se serve, chiudi e riapri l'app.
